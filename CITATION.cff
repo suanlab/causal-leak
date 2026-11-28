@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the original Sensors article."
+title: "causal-leak: code and results for \"Identifier Leakage and a Device-Rule Class in a Sensor Benchmark: A Forensic Audit of Water-Leak Classification\""
+type: software
+version: 1.0-dmkd
+license: MIT
+repository-code: "https://github.com/suanlab/causal-leak"
+authors:
+  - family-names: Lee
+    given-names: Suan
+    affiliation: "School of Computer Science, Semyung University"
+keywords:
+  - data leakage
+  - shortcut learning
+  - benchmark audit
+  - water leak detection
+references:
+  - type: article
+    title: "Machine Learning Model for Leak Detection Using Water Pipeline Vibration Sensor"
+    authors:
+      - family-names: Lee
+        given-names: Suan
+      - family-names: Kim
+        given-names: Byeonghak
+    journal: Sensors
+    volume: 23
+    issue: 21
+    start: 8935
+    year: 2023
+    doi: 10.3390/s23218935

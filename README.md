@@ -126,6 +126,7 @@ leakage-free features:
 ```
 causal-leak/
 ├── README.md, LICENSE (MIT), REPLICATION.md, Dockerfile, Makefile
+├── CITATION.cff, .zenodo.json        citation and archive metadata
 ├── requirements-lock.txt (exact), requirements.txt, requirements-eaai.txt (ranges)
 ├── scripts/
 │   ├── reproduce_all.sh              full experiment + figure pipeline
@@ -231,14 +232,19 @@ Please cite the original Sensors paper and this repository:
   doi     = {10.3390/s23218935}
 }
 
-@misc{lee2026causalleak,
-  author = {Suan Lee},
-  title  = {causal-leak: audit and out-of-distribution re-evaluation of
-            vibration-based water leak detection},
-  year   = {2026},
-  note   = {Code and results: https://github.com/suanlab/causal-leak}
+@software{lee2026causalleak,
+  author  = {Suan Lee},
+  title   = {causal-leak: code and results for ``Identifier Leakage and a
+             Device-Rule Class in a Sensor Benchmark: A Forensic Audit of
+             Water-Leak Classification''},
+  version = {1.0-dmkd},
+  year    = {2026},
+  url     = {https://github.com/suanlab/causal-leak}
 }
 ```
+
+Release `v1.0-dmkd` is the version used for the DMKD article and is archived
+on Zenodo; `CITATION.cff` and `.zenodo.json` carry the metadata.
 
 ## License
 

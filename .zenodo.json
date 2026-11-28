@@ -1,0 +1,17 @@
+{
+  "upload_type": "software",
+  "title": "causal-leak: code and results for \"Identifier Leakage and a Device-Rule Class in a Sensor Benchmark: A Forensic Audit of Water-Leak Classification\"",
+  "version": "1.0-dmkd",
+  "description": "<p>Reproducibility harness for an article submitted to <i>Data Mining and Knowledge Discovery</i>: an audit of the Korean AI Hub water-leak vibration benchmark (dataset 138). It contains the experiment code, the audit tests (A1 identifier-lookup lift; A2 device-rule identity, sufficiency and support diagnostic; A3 evaluation ladder; A4 post-alarm triage at training-calibrated operating points), the nested band-selection routine with its exclusion-manifest checker, sensor- and site-level statistics, the result files behind every reported number (including per-recording predicted probabilities), the figure scripts, and <code>src/cited_numbers.py</code>, which prints every cited number from the result files.</p><p>The AI Hub vibration data are not included; they are distributed by the National Information Society Agency of Korea under their own licence. <code>src/check_provenance.py</code> records SHA-256 hashes and row counts so a fresh download can be checked against the release analysed. The public CWRU bearing data used for the planted-shortcut experiments are fetched by <code>scripts/fetch_cwru.sh</code>.</p>",
+  "creators": [
+    {"name": "Lee, Suan", "affiliation": "School of Computer Science, Semyung University"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["data leakage", "shortcut learning", "benchmark audit", "sensor data",
+               "water leak detection", "out-of-distribution evaluation", "reproducibility"],
+  "related_identifiers": [
+    {"identifier": "10.3390/s23218935", "relation": "references", "scheme": "doi",
+     "resource_type": "publication-article"}
+  ]
+}
