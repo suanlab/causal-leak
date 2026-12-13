@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below, together with the o
 title: "causal-leak: code and results for \"Identifier Leakage and a Device-Rule Class in a Sensor Benchmark: A Forensic Audit of Water-Leak Classification\""
 type: software
 version: 1.0-dmkd
+doi: 10.5281/zenodo.25152001
 license: MIT
 repository-code: "https://github.com/suanlab/causal-leak"
 authors:

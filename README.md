@@ -239,12 +239,13 @@ Please cite the original Sensors paper and this repository:
              Water-Leak Classification''},
   version = {1.0-dmkd},
   year    = {2026},
+  doi     = {10.5281/zenodo.25152001},
   url     = {https://github.com/suanlab/causal-leak}
 }
 ```
 
 Release `v1.0-dmkd` is the version used for the DMKD article and is archived
-on Zenodo; `CITATION.cff` and `.zenodo.json` carry the metadata.
+on Zenodo, [doi:10.5281/zenodo.25152001](https://doi.org/10.5281/zenodo.25152001); `CITATION.cff` and `.zenodo.json` carry the metadata.
 
 ## License
 
